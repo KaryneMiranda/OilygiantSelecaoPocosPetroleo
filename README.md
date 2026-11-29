@@ -1,6 +1,6 @@
 # Seleção de Região para Novos Poços de Petróleo – OilyGiant
 
-Projeto da Sprint 10 em que uso Machine Learning e bootstrapping para ajudar a mineradora OilyGiant a escolher, entre três regiões candidatas, a melhor para abrir 200 novos poços de petróleo.
+Projeto da Sprint 10 do Bootcamp de Data Science da Tripleten, em que uso Machine Learning e bootstrapping para ajudar a mineradora OilyGiant a escolher, entre três regiões candidatas, a melhor para abrir 200 novos poços de petróleo.
 
 ## Objetivo
 
